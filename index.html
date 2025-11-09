@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Cursor Dot -->
+  <div class="cursor-dot"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2 class="logo">Eshwar</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Eshwar Chandra Reddy</h1>
+    <p class="tagline">Developer • Designer • Human</p>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+  
+    <div class="about-grid">
+  
+      <div class="about-card">
+        <h3>Overview</h3>
+        <p>I'm <strong>Eshwar Chandra</strong>, a Computer Science and Engineering student at IIT Indore. I build intelligent systems, explore deep learning for perception, and enjoy working across code, math, and real-world data.</p>
+      </div>
+  
+      <div class="about-card">
+        <h3>Background</h3>
+        <p>I’ve worked on <strong>pose estimation</strong>, <strong>3D geometric reasoning</strong>, <strong>OCR systems</strong>, and global+local feature learning. I also focus heavily on algorithmic thinking through competitive programming.</p>
+      </div>
+  
+      <div class="about-card">
+        <h3>Core Stack</h3>
+        <ul>
+          <li>C++ • Python • JavaScript</li>
+          <li>PyTorch • OpenCV • ViT • DINO • BERT</li>
+          <li>Express • Flask • FastAPI</li>
+          <li>MySQL • Git • Linux</li>
+        </ul>
+      </div>
+  
+      <div class="about-card">
+        <h3>Competitive Programming</h3>
+        <p>Currently improving my <strong>Codeforces → 1500+</strong> and practicing structured reasoning, data structures, and problem-solving speed.</p>
+      </div>
+  
+      <div class="about-card">
+        <h3>Current Interests</h3>
+        <p>I'm exploring how models understand visuals + text and how to build **end-to-end real-world AI systems** that are interpretable, fast, and deployable.</p>
+      </div>
+  
+    </div>
+  </section>
+  
+
+  <section id="resume">
+    <h2 class="section-title">Resume</h2>
+    <div class="iframe-box">
+      <iframe src="https://drive.google.com/file/d/1f4CkJs9WGz7cxXzvEKXgttrKRJ7vWfoQ/preview"></iframe>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+  
+    <div class="projects-grid">
+  
+      <div class="project-card">
+        <h3>IITIshop</h3>
+        <p>E-Commerce platform for IIT Indore students with checkout, role-based dashboards, and secure authentication.</p>
+        <div class="project-tech">
+          <span>JavaScript/Typescript</span><span>React</span><span>MySQL</span><span>JWT Auth</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>ZEUS6D</h3>
+        <p>Zero-shot 6D pose estimation pipeline evaluating symmetry, visibility, and aligning CAD models to real images.</p>
+        <div class="project-tech">
+          <span>Python</span><span>PyTorch</span><span>Open3D</span><span>DINO</span><span>RANSAC + ICP + SVD</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>NutriSnap</h3>
+        <p>AI calorie estimation from food images using VLM-based portion estimation and nutritional retrieval.</p>
+        <div class="project-tech">
+          <span>Computer Vision</span><span>VLM</span><span>RAG</span><span>PyTorch</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>PolyOCR</h3>
+        <p>Multilingual OCR pipeline supporting printed + handwritten text with script detection and noise resilience.</p>
+        <div class="project-tech">
+          <span>OCR</span><span>OpenCV</span><span>PaddleOCR</span><span>Tesseract</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>CAD-to-Image Alignment System</h3>
+        <p>Rendered CAD models using pyrender & trimesh and selected best overlay via pixel-wise cosine similarity.</p>
+        <div class="project-tech">
+          <span>pyrender</span><span>trimesh</span><span>Pose Estimation</span><span>Feature Matching</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>Agents of Justice</h3>
+        <p>Courtroom simulation with interacting narrative agents and logic-based role transitions.</p>
+        <div class="project-tech">
+          <span>LLM</span><span>Agents</span>
+        </div>
+      </div>
+  
+      <div class="project-card">
+        <h3>MNIST Digit Classifier</h3>
+        <p>CNN classifier trained with batch norm + dropout for strong generalization on handwritten digits.</p>
+        <div class="project-tech">
+          <span>PyTorch</span><span>CNN</span><span>Deep Learning</span><span>MNIST</span>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+  
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-desc">Technologies and domains I work with day-to-day.</p>
+  
+    <div class="skills-grid-structured">
+  
+      <div class="skill-category">
+        <h3>Core Programming</h3>
+        <ul>
+          <li>C++ (STL, Competitive Programming)</li>
+          <li>Python (NumPy, OpenCV, PyTorch)</li>
+          <li>JavaScript / TypeScript</li>
+          <li>Data Structures & Algorithms</li>
+          <li>System & Memory Optimization</li>
+        </ul>
+      </div>
+  
+      <div class="skill-category">
+        <h3>Machine Learning & AI</h3>
+        <ul>
+          <li>PyTorch, TensorFlow</li>
+          <li>Computer Vision (ViT, DINO, YOLO, OpenCV)</li>
+          <li>OCR & Multilingual Text Recognition</li>
+          <li>Contrastive Learning & Feature Embeddings</li>
+          <li>BERT, RoBERTa & Transformer Models</li>
+          <li>Dataset Curation & Training Pipelines</li>
+        </ul>
+      </div>
+  
+      <div class="skill-category">
+        <h3>3D Geometry & Vision</h3>
+        <ul>
+          <li>Point Clouds (Open3D, PCL)</li>
+          <li>Pose Estimation (RANSAC + ICP + SVD)</li>
+          <li>Camera Projection & Intrinsics</li>
+          <li>CAD Rendering (trimesh, pyrender)</li>
+          <li>Symmetry & Alignment Metrics</li>
+        </ul>
+      </div>
+  
+      <div class="skill-category">
+        <h3>Backend & API</h3>
+        <ul>
+          <li>Flask / FastAPI</li>
+          <li>Node.js & Express</li>
+          <li>REST & WebSockets</li>
+          <li>Auth & Service Layer Design</li>
+        </ul>
+      </div>
+  
+      <div class="skill-category">
+        <h3>Databases</h3>
+        <ul>
+          <li>MySQL</li>
+          <li>Efficient Querying & Indexing</li>
+          <li>Data Modeling & Normalization</li>
+        </ul>
+      </div>
+  
+      <div class="skill-category">
+        <h3>Tools & Workflow</h3>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>Jupyter, Kaggle, VS Code</li>
+          <li>Experiment Tracking & Reproducibility</li>
+        </ul>
+      </div>
+  
+    </div>
+  
+    <div class="languages-box">
+      <h3>Languages</h3>
+      <p><strong>English:</strong> Good Working Proficiency</p>
+      <p><strong>Hindi / Kannada / Telugu:</strong> Fluent</p>
+    </div>
+  
+  </section>
+  
+
+  <section id="contact">
+    <h2 class="section-title">Contact / Socials</h2>
+  
+    <div class="icon-socials">
+  
+      <a href="mailto:eshwarchandra0307@gmail.com" target="_blank" class="email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://github.com/pitcher69" target="_blank" class="github"><i class="fa-brands fa-github"></i></a>
+      <a href="https://x.com/pitcherpunchst" target="_blank" class="twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.linkedin.com/in/eshwar-chandra-reddy" target="_blank" class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://www.kaggle.com/eshwaronkaggle" target="_blank" class="kaggle"><i class="fa-brands fa-kaggle"></i></a>
+      <a href="https://www.reddit.com/user/pitcherpunchst" target="_blank" class="reddit"><i class="fa-brands fa-reddit"></i></a>
+      <a href="https://discord.com/users/526344861239214090" target="_blank" class="discord"><i class="fa-brands fa-discord"></i></a>
+      <a href="https://www.twitch.tv/pitcherpunchst" target="_blank" class="twitch"><i class="fa-brands fa-twitch"></i></a>
+  
+    </div>
+  </section>
+  
+
+  <footer>
+    <p>© 2025 Eshwar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

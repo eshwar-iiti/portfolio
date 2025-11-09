@@ -1,0 +1,336 @@
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    cursor: none;
+  }
+  
+  html { scroll-behavior: smooth; }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #eee;
+  }
+  
+  /* Cursor Dot */
+  .cursor-dot {
+    width: 12px;
+    height: 12px;
+    background: #59d2fe;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: transform 0.07s ease-out;
+    z-index: 2000;
+  }
+  
+  /* NAVBAR */
+  nav {
+    position: sticky;
+    top: 0;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.9rem 2rem;
+    border-bottom: 1px solid #222;
+    z-index: 1000;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+  }
+  
+  nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+  }
+  
+  nav a:hover { color: #59d2fe; }
+  
+  .hero {
+    text-align: center;
+    padding: 5rem 1rem;
+  }
+  
+  /* Sections */
+  section {
+    max-width: 900px;
+    margin: auto;
+    padding: 3rem 1rem;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    position: relative;
+    transition: 0.3s;
+  }
+  
+  .section-title:hover {
+    color: #59d2fe;
+    text-shadow: 0 0 15px #59d2fe;
+  }
+  
+  /* Resume Frame */
+  .iframe-box {
+    height: 450px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #333;
+  }
+  
+  iframe { width: 100%; height: 100%; border: none; }
+  
+  /* Projects */
+  .project-list { display: grid; gap: 1rem; }
+  
+  .project {
+    background: #1a1a1a;
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #333;
+  }
+  
+  .project a { color: #59d2fe; }
+  
+  /* Skills */
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+  }
+  
+  .skills-grid li {
+    background: #222;
+    padding: 6px 12px;
+    border-radius: 4px;
+  }
+  
+  /* Contact Icons */
+  .socials {
+    display: flex;
+    gap: 1.3rem;
+    justify-content: center;
+    font-size: 2rem;
+  }
+  
+  .socials a { color: #59d2fe; transition: 0.3s; }
+  .socials a:hover { color: white; }
+  
+  footer { text-align: center; padding: 2rem 0; opacity: 0.5; }
+  
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.6rem;
+  }
+  
+  /* Project Block Style */
+  .project-card {
+    background: #141414;
+    padding: 1.6rem;
+    border-radius: 10px;
+    border: 1px solid #2a2a2a;
+    transition: transform 0.3s ease, box-shadow 0.35s ease, border-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Glow Hover Effect */
+  .project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    border-color: #59d2fe;
+    box-shadow: 0 0 25px rgba(89, 210, 254, 0.35);
+  }
+  
+  /* Title Hover glow */
+  .project-card h3 {
+    margin-bottom: 8px;
+    transition: 0.3s;
+  }
+  
+  .project-card:hover h3 {
+    color: #59d2fe;
+    text-shadow: 0 0 12px rgba(89, 210, 254, 0.8);
+  }
+  
+  /* Project Tags */
+  .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  
+  .project-tech span {
+    background: #1f1f1f;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 0.74rem;
+    opacity: 0.9;
+    transition: 0.3s;
+  }
+  
+  /* Slight highlight on tags when hovered */
+  .project-card:hover .project-tech span {
+    background: #222;
+    opacity: 1;
+  }
+  
+  .skills-grid-structured {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.6rem;
+    margin-top: 1.5rem;
+  }
+  
+  .skill-category {
+    background: #141414;
+    padding: 1.4rem;
+    border-radius: 10px;
+    border: 1px solid #2a2a2a;
+    transition: 0.3s;
+  }
+  
+  .skill-category:hover {
+    transform: translateY(-6px);
+    border-color: #59d2fe;
+    box-shadow: 0 0 20px rgba(89, 210, 254, 0.35);
+  }
+  
+  .skill-category h3 {
+    margin-bottom: 0.6rem;
+    color: #59d2fe;
+  }
+  
+  .skill-category ul {
+    list-style: none;
+    opacity: 0.9;
+  }
+  
+  .skill-category li {
+    margin: 4px 0;
+    font-size: 0.92rem;
+  }
+  
+  /* Languages Box */
+  .languages-box {
+    margin-top: 2.5rem;
+    background: #111;
+    padding: 1.3rem;
+    border-radius: 8px;
+    border: 1px solid #2a2a2a;
+    text-align: center;
+    opacity: 0.85;
+  }
+  
+  /* Prevent visited links from changing color */
+.icon-socials a:link,
+.icon-socials a:visited,
+.icon-socials a:active {
+  color: #ffffffcc;
+  text-decoration: none;
+}
+
+/* Layout */
+.icon-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  padding: 40px 0;
+  flex-wrap: wrap;
+}
+
+/* Bigger icons */
+.icon-socials a {
+  font-size: 45px;
+  transition: 0.3s ease;
+}
+
+/* Hover brand colors */
+.icon-socials a.email:hover {
+  color: #d44638;
+  text-shadow: 0 0 14px #d44638;
+}
+.icon-socials a.github:hover {
+  color: #ffffff;
+  text-shadow: 0 0 14px #ffffff;
+}
+.icon-socials a.twitter:hover {
+  color: #000000;
+  text-shadow: 0 0 14px #299ef1;
+}
+.icon-socials a.linkedin:hover {
+  color: #0077b5;
+  text-shadow: 0 0 14px #0077b5;
+}
+.icon-socials a.kaggle:hover {
+  color: #20beff;
+  text-shadow: 0 0 14px #20beff;
+}
+.icon-socials a.reddit:hover {
+  color: #ff4500;
+  text-shadow: 0 0 14px #ff4500;
+}
+.icon-socials a.discord:hover {
+  color: #5865f2;
+  text-shadow: 0 0 14px #5865f2;
+}
+.icon-socials a.twitch:hover {
+  color: #9146ff;
+  text-shadow: 0 0 14px #9146ff;
+}
+
+/* Scale effect */
+.icon-socials a:hover {
+  transform: scale(1.45);
+}
+
+#about .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+  }
+  
+  .about-card {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 22px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  
+  /* Text hover effect */
+  .about-card p, 
+  .about-card li, 
+  .about-card h3 {
+    transition: color 0.25s ease;
+  }
+  
+  .about-card:hover p,
+  .about-card:hover li,
+  .about-card:hover h3 {
+    color: #00eaff; /* glow aqua */
+  }
+  
+  .about-card:hover {
+    transform: translateY(-6px);
+    border-color: #00eaff;
+    box-shadow: 0 0 18px rgba(0, 234, 255, 0.35);
+  }
+  
+  .about-card ul {
+    padding-left: 16px;
+    line-height: 1.6;
+  }
+  
